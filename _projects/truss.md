@@ -15,5 +15,7 @@ image: assets/images/cover.jpg
   <img src="{{ '/assets/images/truss-6.jpg' | relative_url }}" alt="ENGRD 2020 Truss Design Page 6" style="max-width: 100%; height: auto; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 4px;" />
 </div>
 
-Minimized mass: $78.424\text{ m} \times (8.2627 \times 10^{-5}\text{ m}^2) \times 2710\text{ kg/m}^3 \approx \mathbf{17.6\text{ kg}}$ ($\approx \mathbf{38.7\text{ lb}}$)
-Minimized weight: $172.2698\text{ N} \div 4.4482\text{ N/lbf} \approx \mathbf{172.3\text{ N}}$ ($\approx \mathbf{38.7\text{ lbf}}$)
+<div style="margin-top: 20px; font-size: 0.95rem;">
+  <p><strong>Minimized mass:</strong> <strong>17.6 kg</strong></p>
+  <p><strong>Minimized weight:</strong> <strong>172.3 N</strong></p>
+</div>
